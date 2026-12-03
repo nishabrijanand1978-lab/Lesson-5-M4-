@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>About Myself!</title>
+    </head>
+<body>
+<h2>My Profile and Favourite Colours</h2>
+<p id="profile"></p>
+<p id="pet"></p>
+<p id="favcolor"></p>
+<p id="before"></p>
+<p id="after"></p>
+<script>
+
+var student = {
+    name: "Akshita",
+    hobby: "Playing guitar and sketching",
+    "favorite sport": "Football",
+    pet: "Golden Retriever and German Shepherd"
+};
+
+var colors = ["Black", "Lilac", "Light Blue", "Butter Yellow"];
+
+document.getElementById("profile").innerHTML =
+    "Name: " + student.name + "<br>" +
+    "Hobby: " + student.hobby + "<br>" +
+    "Favorite Sport: " + student["favorite sport"];
+
+document.getElementById("pet").innerHTML =
+    "Favorite Pets: " + student.pet;
+
+document.getElementById("favcolor").innerHTML =
+    "Favorite Color: " + colors[1];
+
+document.getElementById("before").innerHTML =
+    "Colors Before Pop: " + colors.join(" * ");
+
+colors.pop();
+
+document.getElementById("after").innerHTML =
+    "Colors After Pop: " + colors.join(" * ");
+
+</script>
+</body>
+</html>

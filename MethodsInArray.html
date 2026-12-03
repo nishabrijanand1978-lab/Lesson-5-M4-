@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Methods In JavaScript</title>
+        <style>
+            body {
+                background-color: rgb(238, 238, 162) li;
+                color: rgb(245, 245, 4);
+                text-align: center;
+            }
+
+            h2, h3 {
+                text-shadow: 2px 2px 2px rgb(231, 137, 48);
+            }
+
+            p {
+                font-size: 20px;
+                text-shadow: 2px 2px 2px rgb(231, 137, 48);
+            }
+        </style>
+    </head>
+    <body>
+        <h2>JavaScript Array Methods</h2>
+        <h3>Join() and Pop()</h3>
+        <p><b>Join Methods:</b> Joins Array elements in a string and <b>Pop Method:</b> Removes the last element</p>
+
+        <p id="Join"></p>
+        <p id="FirstPop"></p>
+        <p id="SecondPop"></p>
+
+        <script>
+            var Colours = ["PastelGreen", "LightCoral", "Lavender", "LightPink", "LightYellow"] ;
+            document.getElementById("Join").innerHTML = Colours.join(" , ") ;
+            Colours.push("Blue");
+            document.getElementById("FirstPop").innerHTML = Colours.join(" , ") ;
+            
+            document.getElementById("FirstPop").innerHTML = Colours.join(" , ") ;
+        </script>
+    </body>
